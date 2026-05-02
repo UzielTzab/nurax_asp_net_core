@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="apipos.Api/apipos.Api.csproj" />
+  <Project Path="apipos.Application/apipos.Application.csproj" />
+  <Project Path="apipos.Domain/apipos.Domain.csproj" />
+  <Project Path="apipos.Infrastructure/apipos.Infrastructure.csproj" />
+</Solution>

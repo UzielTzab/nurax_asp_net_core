@@ -1,0 +1,15 @@
+services:
+  api:
+    build:
+      target: dev
+    command: dotnet watch --project apipos.Api/apipos.Api.csproj run --no-launch-profile
+    volumes:
+      - .:/src
+      - nuget-cache:/root/.nuget/packages
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      DOTNET_USE_POLLING_FILE_WATCHER: "1"
+      ConnectionStrings__Default: Host=db;Port=5432;Database=apipos;Username=apipos;Password=apipos123
+
+volumes:
+  nuget-cache:
